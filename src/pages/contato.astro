@@ -20,7 +20,7 @@ import { empresa } from '../data/empresa.js';
         	src={empresa.fachada.foto}
        		alt="Fachada da empresa"
         	width="450"
-        	style="width: 100%; object-fit: cover; display: block; border: 2px solid #d2a6e9; border-radius: 10px; margin-bottom: 1.5rem;"
+        	style="width: 100%; object-fit: cover; display: block; border: 1px solid #480191; border-radius: 10px; margin-bottom: 1.5rem;"
     	/>
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
@@ -31,7 +31,8 @@ import { empresa } from '../data/empresa.js';
 				<Cartao>
 					<h2>Nossa Sede</h2>
 					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
+						{empresa.contato.endereco.logradouro}
+						{empresa.contato.endereco.complemento}<br/>
 						{empresa.contato.endereco.bairro}<br/>
 						{empresa.contato.endereco.cidadeEstado}<br/>
 						CEP: {empresa.contato.endereco.cep}

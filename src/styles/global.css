@@ -6,7 +6,7 @@
   --cor-primaria-footer: #e9b5f3;
   --cor-secundaria: #fa31b0;
   --cor-secundaria-footer: #e997cb;
-  --cor-destaque: #480191;
+  --cor-destaque: #580fa1;
   --cor-destaque-footer: #dac3f1; 
   --cor-fundo: #f0d4ff;
   --cor-fundo-alt: #f8ebff;
@@ -115,6 +115,7 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria-botao);
+  background-color: var(--cor-texto-invertido);
+  color: var(--cor-secundaria);
   text-decoration: none;
 }

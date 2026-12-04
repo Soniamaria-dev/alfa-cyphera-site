@@ -4,7 +4,7 @@ export const empresa = {
   historia:
     "Quando duas engenheiras de sistemas, Sônia Maria e Lorenna Victoria,  tiveram seus algoritmos proprietários roubados em um ataque avassalador que quase destruiu sua reputação, elas decidiram que nenhum outro desenvolvedor passaria pela mesma vulnerabilidade; assim nasceu a AlfaCyphera, uma fortaleza digital forjada da dor da traição cibernética. Unindo-se aos melhores especialistas em criptografia para transformar cicatrizes em blindagem, a empresa desenvolveu um protocolo revolucionário de varredura preditiva que isola brechas antes mesmo que os invasores percebam sua existência. Hoje, a AlfaCyphera é mundialmente aclamada como o padrão definitivo em proteção de códigos-fonte e ativos críticos, transformando a pior falha da vida de suas fundadoras na maior garantia de segurança para o mercado corporativo global.",
   missao:
-    "Blindar a inovação global, protegendo o código e os dados de nossos clientes com a mesma intransigência e precisão com que defendemos a nossa própria história",
+    "Blindar a inovação global, protegendo o código e os dados de nossos clientes com a mesma intransigência e precisão com que defendemos a nossa própria história.",
   visao:
     "Ser o padrão global e inquestionável de segurança para a arquitetura de software, construindo um ecossistema digital onde nenhuma grande ideia volte a ser roubada ou comprometida.",
   valores: [
@@ -35,7 +35,7 @@ export const empresa = {
       complemento: "",
       bairro: "Pinheiros",
       cidadeEstado: "São Paulo - SP",
-      cep: "05409-010."
+      cep: "05409-010"
     }
   },
   equipe: [
